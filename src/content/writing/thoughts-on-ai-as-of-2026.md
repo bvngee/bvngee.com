@@ -13,11 +13,11 @@ December 2026) with a focus on software development. <b>Subject to change</b> as
 and corporations evolve. Felt like writing down.
 </aside>
 
-I am strongly against Big Tech's obsession with AI and with replacing human
-labor. I do believe that LLMs are a super useful tool to have access to, but I
-think AI companies are nothing short of awful. Largely, the push for adoption of
-AI is in direct opposition with everything we should be fighting for. Allow me
-to explain.
+TL;DR: I am strongly against Big Tech's obsession with AI and with replacing
+human labor. I believe that LLMs are super useful tools, but I think AI
+companies are nothing short of awful. Largely, I think that the push for AI
+adoption is in direct opposition with everything we should be fighting for.
+Allow me to explain.
 
 Using an AI agent to do your work for you means sacrificing understanding,
 authenticity, and most importantly learning, usually in the name of
